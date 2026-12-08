@@ -1,7 +1,7 @@
 // Which county this Information app is for. The only per-county settings in
 // the app besides src/data/links.js — everything else (menu, county-apps
 // strip, feed reader, link tree) is shared across all the *CountyInformation
-// apps and swept from DelawareCountyInformation by
+// apps and swept from TrumbullCountyInformation by
 // Statehouse/scripts/sweep-county-information.py.
 export const COUNTY = {
   name: "Paulding",
@@ -28,12 +28,26 @@ export const GITHUB_ACTIONS_URL = `${GITHUB_REPO_URL}/actions`;
 /**
  * Built-in copy of this county's apps, used until county-apps.json loads and
  * whenever it can't be reached (offline, hub down). Same shape as the feed.
- * The live feed wins when it differs. Snapshot: 2026-11-08.
+ * The live feed wins when it differs. Snapshot: 2026-12-08.
  */
 export const FALLBACK_APPS = [
+  { label: "Ambulance Services", kind: "Ambulance Services", href: "https://mikecostarella.github.io/OhioAmbulanceServices/#/county/paulding" },
+  { label: "Cannabis Licenses", kind: "Cannabis Licenses", href: "https://mikecostarella.github.io/OhioCannabisLicenses/#/county/paulding" },
+  { label: "Corrections", kind: "Corrections", href: "https://mikecostarella.github.io/OhioCorrections/#/county/paulding" },
+  { label: "Courts", kind: "Courts", href: "https://mikecostarella.github.io/OhioCourts/#/county/paulding" },
+  { label: "Data Centers", kind: "Data Centers", href: "https://mikecostarella.github.io/OhioDataCenters/#/county/paulding" },
   { label: "Elections", kind: "Elections", href: "https://mikecostarella.github.io/OhioElections/#/paulding" },
+  { label: "Health Insurers", kind: "Health Insurers", href: "https://mikecostarella.github.io/OhioHealthInsurers/#/county/paulding/view/county" },
+  { label: "Hospitals", kind: "Hospitals", href: "https://mikecostarella.github.io/OhioHospitals/#/county/paulding" },
+  { label: "Income Tax", kind: "Income Tax", href: "https://mikecostarella.github.io/OhioIncomeTaxes/#/county/paulding" },
   { label: "Information", kind: "Information", href: "https://mikecostarella.github.io/PauldingCountyInformation/" },
+  { label: "Jurisdictions", kind: "Jurisdictions", href: "https://mikecostarella.github.io/OhioJurisdictions/#/county/paulding" },
   { label: "Liquor Permits", kind: "Liquor Permits", href: "https://mikecostarella.github.io/OhioLiquorPermits/#/county/paulding" },
   { label: "Parcels Map", kind: "Parcels", href: "https://mikecostarella.github.io/PauldingCountyParcels/" },
+  { label: "Public Libraries", kind: "Public Libraries", href: "https://mikecostarella.github.io/OhioLibraries/#/county/paulding" },
+  { label: "School Districts", kind: "School Districts", href: "https://mikecostarella.github.io/OhioSchoolDistricts/#/county/paulding" },
+  { label: "Schools", kind: "Schools", href: "https://mikecostarella.github.io/OhioSchools/#/county/paulding" },
+  { label: "Sports Venues", kind: "Sports Venues", href: "https://mikecostarella.github.io/OhioSportsVenues/#/county/paulding" },
+  { label: "State Vendors", kind: "State Vendors", href: "https://mikecostarella.github.io/OhioStateVendors/#/county/paulding/view/county" },
   { label: "Voters", kind: "Voters", href: "https://mikecostarella.github.io/PauldingCountyVoters/" }
 ];
